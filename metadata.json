@@ -1,0 +1,8 @@
+{
+  "name": "PennyWise",
+  "description": "Student Financial Management, Verified Indian Banking Intelligence & Context-Aware AI Financial Decision Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
